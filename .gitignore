@@ -1,0 +1,3 @@
+*.txt
+!vendor/**/*.txt
+.DS_Store
